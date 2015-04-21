@@ -12,6 +12,7 @@ The goal of the game is to move the little Mister Happy touching on the left/rig
 The level has en impact on asteroids' speed and thier number on screen.
 
 If you desactivate the UIDynamic version a NSTimer version of the game will be used (that version is and will be less updated).
+You can no longer change de game version. Only UIDynamic available. Code for NSTimer still in the app for exemple.
 
 ### Game screen
 ![Game screen](http://i.imgur.com/Bq1tdPD.png)
