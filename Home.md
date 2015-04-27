@@ -2,14 +2,14 @@
 
 Little game developped for the [iOS developement MOOC by UPMC](https://www.france-universite-numerique-mooc.fr/)  (in French).
 
-The goal of the game is to move the little Mister Happy touching on the left/right of the screen in order avoid the asteroids.
+The goal of the game is to move the little Mister Happy touching on the left/right side of the screen in order avoid the asteroids.
 
 ### Welcome screen
 ![Welcome Screen](http://i.imgur.com/wCBqqG7.png)
 
 ### Preferences screen
 ![Preferences screen](http://i.imgur.com/PXQ1wjy.png)
-The level has en impact on asteroids' speed and their number on screen.
+The level has an impact on asteroids' speed and their number on screen.
 
 You can choose the version of the game:
 - SpriteKit: using the SpritKite framework (best suitable for this kind of game)
