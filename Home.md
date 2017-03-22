@@ -9,6 +9,7 @@ The goal of the game is to move the little Mister Happy touching on the left/rig
 
 ### Preferences screen
 ![Preferences screen](http://i.imgur.com/PXQ1wjy.png)
+
 The level has an impact on asteroids' speed and their number on screen.
 
 You can choose the version of the game:
